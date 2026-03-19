@@ -1,11 +1,35 @@
-<div align="center">
+# Noor - Pakistani Women's Clothing Store
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Welcome to your premium e-commerce platform. This website is built with React, Tailwind CSS, and Firebase.
 
-  <h1>Built with AI Studio</h2>
+## How to Add Products
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+To manage your store's inventory, follow these steps:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 1. Login as Admin
+The store's admin features are restricted to the primary owner.
+- Click the **Login** button in the top navigation bar.
+- Sign in using your Google account: **muhammad@includework.com**.
+- Once logged in, a **Settings (Gear Icon)** will appear in the navigation bar.
 
-</div>
+### 2. Open the Admin Panel
+- Click the **Settings (Gear Icon)** to open the "Add New Product" panel.
+
+### 3. Fill in Product Details
+Provide the following information for each new item:
+- **Product Name**: e.g., "Floral Embroidered Lawn Suit"
+- **Category**: Choose from Unstitched, Ready-to-Wear, Formal, etc.
+- **Price (PKR)**: Enter the price in Pakistani Rupees.
+- **Initial Stock**: The quantity available for sale.
+- **Image URL**: Provide a link to a high-quality image of the product. You can use services like Unsplash or your own image hosting.
+- **Description**: Describe the fabric, embroidery details, and style.
+
+### 4. Save
+- Click **Add Product**. The item will immediately appear in the "Featured Designs" section on the homepage.
+
+---
+
+## Technical Details
+- **Frontend**: React 19, Tailwind CSS 4, Lucide Icons, Motion.
+- **Backend**: Firebase Firestore (Database) and Firebase Authentication.
+- **Styling**: Warm Organic / Cultural aesthetic.
